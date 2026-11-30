@@ -1,4 +1,5 @@
 game_no,game_date,used_word
+1990,11-30-2026,worth
 1989,11-29-2026,peony
 1988,11-28-2026,woozy
 1987,11-27-2026,sheaf
