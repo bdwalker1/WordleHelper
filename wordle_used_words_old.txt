@@ -489,6 +489,7 @@ dolly
 donor
 donut
 dopey
+dorky
 doubt
 dough
 dowdy
