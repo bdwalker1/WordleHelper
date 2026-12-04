@@ -1,4 +1,5 @@
 game_no,game_date,used_word
+1993,12-03-2026,radar
 1992,12-02-2026,dorky
 1991,12-01-2026,sauce
 1990,11-30-2026,worth
