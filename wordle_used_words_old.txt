@@ -407,6 +407,7 @@ credo
 creed
 crepe
 crept
+cress
 crest
 crime
 crimp
