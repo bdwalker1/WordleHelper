@@ -475,6 +475,7 @@ dimly
 diner
 dingo
 dingy
+diode
 dirge
 disco
 ditto
