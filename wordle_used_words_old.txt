@@ -1528,6 +1528,7 @@ smite
 smith
 smock
 smoke
+smoky
 snack
 snafu
 snail
