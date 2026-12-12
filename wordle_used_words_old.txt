@@ -29,6 +29,7 @@ after
 again
 agape
 agate
+agave
 agent
 agile
 aging
