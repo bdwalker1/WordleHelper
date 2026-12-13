@@ -1339,6 +1339,7 @@ rehab
 relax
 relay
 relic
+remap
 remit
 remix
 renew
