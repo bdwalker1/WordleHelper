@@ -24,6 +24,7 @@ adore
 adorn
 adult
 affix
+afire
 afoot
 after
 again
