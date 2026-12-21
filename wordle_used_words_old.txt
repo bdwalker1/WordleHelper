@@ -660,6 +660,7 @@ fluke
 flume
 flung
 flunk
+flush
 flute
 flyer
 foamy
